@@ -1,0 +1,171 @@
+/* Base Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Body Layout */
+body {
+    min-height: 100vh;
+    background-color: #f2f5f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    display: flex;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    background-color: #ffffff;
+}
+
+/* Left Panel */
+.left-panel {
+    width: 50%;
+    background-color: #3c82f6;
+    color: white;
+    padding: 60px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.left-panel h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.left-panel p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #e6ecf5;
+}
+
+.track-text {
+    margin-top: 30px;
+    font-size: 18px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.get-started {
+    margin-top: 20px;
+    padding: 12px 26px;
+    font-size: 15px;
+    font-weight: 500;
+    border: none;
+    background-color: #ffffff;
+    color: #3c82f6;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.get-started:hover {
+    background-color: #eaf1ff;
+}
+
+/* Right Panel */
+.right-panel {
+    width: 50%;
+    background-color: #f7f9fb;
+    padding: 60px 40px;
+}
+
+.right-panel h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #222;
+}
+
+/* Form Group */
+.form-group {
+    margin-bottom: 22px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #444;
+}
+
+.form-group input {
+    padding: 12px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #fff;
+    transition: 0.3s;
+}
+
+.form-group input:focus {
+    border-color: #3c82f6;
+    background-color: #f0f6ff;
+    outline: none;
+}
+
+/* Error Input */
+.form-group.error input {
+    border-color: #e74c3c;
+    background-color: #ffeaea;
+}
+
+.error-message {
+    color: #e74c3c;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+/* Icons */
+.icon {
+    margin-right: 5px;
+}
+
+/* Button */
+.login-button {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    background-color: #3c82f6;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+.login-button:hover {
+    background-color: #2a6fd1;
+}
+
+/* Register Text */
+.register {
+    margin-top: 15px;
+    font-size: 14px;
+    text-align: center;
+    color: #555;
+}
+
+.register a {
+    color: #3c82f6;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.register a:hover {
+    text-decoration: underline;
+}
